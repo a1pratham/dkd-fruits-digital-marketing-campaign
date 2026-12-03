@@ -25,3 +25,8 @@ See the `creatives` folder for all five campaign designs.
 
 ## Project Type
 Digital Marketing | Social Media Design | Advertising Creatives
+
+## Design Source
+- **Tool:** Canva
+- **Project:** DKD Fruits – Digital Marketing Campaign
+- **Canva Design:** [View Project on Canva](https://canva.link/sqn5ov3ali4n7gn)
